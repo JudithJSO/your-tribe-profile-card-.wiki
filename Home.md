@@ -1,5 +1,9 @@
 ### "Wikihow, hoe maak ik een visitekaartje in HTML en CSS? "
 
+_"5 Antwoorden gevonden op de vraag "Hoe maak ik een visitekaartje in HTML en CSS, wilt u deze bekijken?"_
+
+> YES
+
 * :mag_right: [Analyseren](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Analyseren)
 * :pencil2: [Ontwerpen](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Ontwerpen)
 * :hammer: [Bouwen](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Bouwen)
