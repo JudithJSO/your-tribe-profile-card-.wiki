@@ -1,4 +1,4 @@
-"# Wikihow, hoe maak ik een visitekaartje in HTML en CSS?"
+" # Wikihow, hoe maak ik een visitekaartje in HTML en CSS? "
 
 * :mag_right: [Analyseren](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Analyseren)
 * :pencil2: [Ontwerpen](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Ontwerpen)
