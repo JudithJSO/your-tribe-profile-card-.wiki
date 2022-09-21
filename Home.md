@@ -11,6 +11,7 @@ _"5 Antwoorden gevonden op de vraag "Hoe maak ik een visitekaartje in HTML en CS
 
 <details>
 <summary> Klik dan hier </summary>
+<br>
 
 * :mag_right: [Analyseren](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Analyseren)
 * :pencil2: [Ontwerpen](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Ontwerpen)
