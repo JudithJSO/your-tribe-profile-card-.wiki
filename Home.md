@@ -1,4 +1,4 @@
-### "Wikihow, hoe maak ik een visitekaartje in HTML en CSS? "
+### "Wikihow, hoe maak ik een visitekaartje in HTML en CSS?"
 
 _"5 Antwoorden gevonden op de vraag "Hoe maak ik een visitekaartje in HTML en CSS. Wilt u deze bekijken?"_
 
