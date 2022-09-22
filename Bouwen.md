@@ -3,6 +3,7 @@
 Om te beginnen werd er al een template beschikbaar gesteld van de opleiding:
 
 ![visitekaart_voorbeeld](https://user-images.githubusercontent.com/112855926/191710279-ac2b5000-79f0-466e-93de-0a41fb7c902b.jpg)
+<br>
 _Deze dient aangepast te worden naar je eigen persoonlijke visitekaart, de resultaten staan in ["ontwerpen" ](https://github.com/LunarPhoenix-Judith/your-tribe-profile-card-/wiki/Ontwerpen)_
 
 
